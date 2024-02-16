@@ -13,6 +13,6 @@ Hi! Welcome to my personal wiki web page for CMPE352. My name is Berkay. I am cu
 
 ## Contact Me
 * Github: [berkaykeskino](https://github.com/berkaykeskino)
-* E-mail: [Dr. Ken Lunde](mailto:lunde@adobe.com?subject=[GitHub]%20Source%20Han%20Sans)
+* E-mail: [keskinberkay30@gmail.com](mailto:keskinberkay30@gmail.com?)
 * LinkedIn:[Muhammet Berkay Kesin](https://www.linkedin.com/in/muhammet-berkay-keskin-a9b0b321b/)
 
